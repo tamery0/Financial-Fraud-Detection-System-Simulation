@@ -1,4 +1,4 @@
-# Fraud Detection Graph Mini Product
+# Financial Fraud Detection System Simulation
 
 This project builds a synthetic fintech transaction network, stores it in SQLite, extracts SCC communities with Kosaraju, scores suspicious clusters, visualizes the graph, and exports outputs.
 
